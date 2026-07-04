@@ -23,9 +23,6 @@ function h($v) {
     return htmlspecialchars((string)($v ?? ''), ENT_QUOTES, 'UTF-8');
 }
 
-// ════════════════════════════════════════════════════════════
-
-// ════════════════════════════════════════════════════════════
 if ($type === 'pasien') {
     $status = $_GET['status'] ?? 'semua'; // aktif | pulang | semua
 
