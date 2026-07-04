@@ -24,7 +24,7 @@ function h($v) {
 }
 
 // ════════════════════════════════════════════════════════════
-// EXPORT 1: DAFTAR PASIEN (CSV — langsung kebuka rapi di Excel)
+
 // ════════════════════════════════════════════════════════════
 if ($type === 'pasien') {
     $status = $_GET['status'] ?? 'semua'; // aktif | pulang | semua
